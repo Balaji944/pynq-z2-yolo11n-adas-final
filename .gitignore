@@ -1,0 +1,35 @@
+# Python / Streamlit
+__pycache__/
+*.py[cod]
+*.bak
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Large local media & scratch folders
+video_experiment/input_videos/*
+!video_experiment/input_videos/.gitkeep
+video_experiment/output_videos/*
+!video_experiment/output_videos/.gitkeep
+video_experiment/frames/*
+!video_experiment/frames/.gitkeep
+video_experiment/calibration/*
+!video_experiment/calibration/.gitkeep
+
+# Vivado temporary outputs
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+
+# Secrets & OS files
+.env
+*.pem
+*.key
+id_rsa*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+{
+    "base_weights":  "yolo11n.pt",
+    "imgsz":  320,
+    "allowed_classes":  {
+                            "2":  "Car",
+                            "3":  "Motorcycle",
+                            "5":  "Bus",
+                            "7":  "Truck"
+                        }
+}
