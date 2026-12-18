@@ -252,6 +252,8 @@ def main():
         raise FileNotFoundError(f"Video not found: {video_path}")
 
     exp_dir = Path(__file__).resolve().parent
+    for folder in ("logs", "output_videos"):
+        (exp_dir / folder).mkdir(parents=True, exist_ok=True)
     out_video = exp_dir / "output_videos" / f"{video_path.stem}_pynq_compare.mp4"
     csv_path = exp_dir / "logs" / f"{video_path.stem}_metrics.csv"
 

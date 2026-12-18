@@ -1,35 +1,45 @@
-# Python / Streamlit
+# Local environments and credentials
+.env*
+.venv*/
+venv/
 __pycache__/
 *.py[cod]
-*.bak
-.venv/
-venv/
 .streamlit/secrets.toml
-
-# Large local media & scratch folders
-video_experiment/input_videos/*
-!video_experiment/input_videos/.gitkeep
-video_experiment/output_videos/*
-!video_experiment/output_videos/.gitkeep
-video_experiment/frames/*
-!video_experiment/frames/.gitkeep
-video_experiment/calibration/*
-!video_experiment/calibration/.gitkeep
-
-# Vivado temporary outputs
-*.jou
-*.log
-*.str
-.Xil/
-*.cache/
-*.hw/
-*.sim/
-*.ip_user_files/
-
-# Secrets & OS files
-.env
 *.pem
 *.key
 id_rsa*
 Thumbs.db
 .DS_Store
+*.bak*
+*.orig_bak
+# Local experiments, archives and reports
+/_backup*/
+/backups/
+/build_vehicle_tile/
+/RVCEwork/
+/paper_work/
+/phase2slides/
+/PYNQ_Z2_Team_Task_Tracker.md
+/Ultralytics/
+/runs/*
+!/runs/yolov8_int8_preview/
+/runs/yolov8_int8_preview/*
+!/runs/yolov8_int8_preview/pynq_int8_package/
+/runs/yolov8_int8_preview/pynq_int8_package/*
+!/runs/yolov8_int8_preview/pynq_int8_package/meta.json
+/video_experiment/*/*
+!/video_experiment/*/.gitkeep
+/*_result.jpg
+/pynq_vs_fp32_compare.jpg
+# Keep the deployable pair only
+/build_pynq_yolov8_int8/*
+!/build_pynq_yolov8_int8/out/
+/build_pynq_yolov8_int8/out/*
+!/build_pynq_yolov8_int8/out/pynq_yolov8_int8.bit
+!/build_pynq_yolov8_int8/out/pynq_yolov8_int8.hwh
+*.jou
+*.log
+*.str
+.Xil/
+*.dcp
+*.pb

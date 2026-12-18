@@ -1,0 +1,9 @@
+*.bit binary
+*.pt binary
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.hwh text eol=lf
+results/metrics/*.csv text eol=lf
+*.py text eol=lf
+*.tcl text eol=lf
